@@ -31,7 +31,7 @@ A basic validation has been performed if all the fields are entered correctly.If
 an error"please enter the required fields" is thrown.The link has been pasted below.
 
 After the user have registered the user will be redirected to the login page where he/she can give the valid credentials
-and will be redirected to the weather page.
+and will be redirected to the weather page.The links have been pasted below.
 
                                  
 
