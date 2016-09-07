@@ -33,5 +33,12 @@ an error"please enter the required fields" is thrown.The link has been pasted be
 After the user have registered the user will be redirected to the login page where he/she can give the valid credentials
 and will be redirected to the weather page.The links have been pasted below.
 
+Weather Page
+
+After successful login the user will be redirected to the the weather page where he can given the source location
+which will have a to search feature and the same goes to the destination.The links have been pasted below.
+
+After giving the required source and destination the user will get the path from the source to destination and the temperature displayed .The link has been pasted below
+
                                  
 
