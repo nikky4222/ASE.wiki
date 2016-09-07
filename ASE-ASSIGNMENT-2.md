@@ -7,19 +7,25 @@ Wireframe:
 
 Wireframe acts as a blue print for the application 
 Wireframes for the home,login and register pages have been pasted below
-
+![](https://github.com/nikky4222/ASE/blob/master/lab2/Documentation/test.png)
+![](https://github.com/nikky4222/ASE/blob/master/lab2/Documentation/test2.png)
+![](https://github.com/nikky4222/ASE/blob/master/lab2/Documentation/test2%20(1).png)
 HomePage:
 Home page have a button "Login" and when you click on the login button it navigates to the login page
 The link for the home page has been pasted below
-
+![](https://github.com/nikky4222/ASE/blob/master/lab2/Documentation/login.png)
 LoginPage:
 In the Login page if you are an existing user you can give the user name and password,if not you can click on register
 which will navigate you to register page.
+![](https://github.com/nikky4222/ASE/blob/master/lab2/Documentation/login1.png)
+
 In login page 3 validation check has been performed where
 1) if the username and password text fields are empty it throws
 an alert "please enter user name and password".The link has been pasted below.
+![](ASE/lab2/Documentation/loginvalid.png)
 2)If the username has been entered and the password isn't entered it throws an alert"please enter the password".The link
 has been pasted below.
+![](ASE/lab2/Documentation/loginvalid1.png)
 3)If the Password has been entered and the user name hasn't been entered it throws an  alert"please enter the username".The link has been pasted below
 
 After giving the validcredentials the user is navigated to the weather page where he can get the temperature 
