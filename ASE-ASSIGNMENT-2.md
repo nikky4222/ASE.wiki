@@ -12,5 +12,26 @@ HomePage:
 Home page have a button "Login" and when you click on the login button it navigates to the login page
 The link for the home page has been pasted below
 
+LoginPage:
+In the Login page if you are an existing user you can give the user name and password,if not you can click on register
+which will navigate you to register page.
+In login page 3 validation check has been performed where
+1) if the username and password text fields are empty it throws
+an alert "please enter user name and password".The link has been pasted below.
+2)If the username has been entered and the password isn't entered it throws an alert"please enter the password".The link
+has been pasted below.
+3)If the Password has been entered and the user name hasn't been entered it throws an  alert"please enter the username".The link has been pasted below
+
+After giving the validcredentials the user is navigated to the weather page where he can get the temperature 
+of the source and the destination.
+
+Registration Page:
+If the user has visited the website for the first time.He need to register first where the user need to provide an username,password and email address.
+A basic validation has been performed if all the fields are entered correctly.If they haven't entered any of the fields
+an error"please enter the required fields" is thrown.The link has been pasted below.
+
+After the user have registered the user will be redirected to the login page where he/she can give the valid credentials
+and will be redirected to the weather page.
+
                                  
 
