@@ -13,7 +13,13 @@ Yahoo, Twitter, Instagram, etc.)
 
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/loginpage.png)
 
+Sign In is also  done with the help of oAuth 2.0 which permits the user to sign up with social login instead of creating 
+signing up .Here Google oauth2 is used.
+
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/oauth1.png)
+
+After the credentials are given the user will be asked for the permissions that the site would want access to and after
+permitting the permission the user will be redirected to the mash up application page
 
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/oauth2.png)
 
@@ -21,7 +27,12 @@ Yahoo, Twitter, Instagram, etc.)
 
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/mashup1.png)
 
+After the user speaks with the help of microphone the retrieve sentiment helps to perform a sentimental analysis using
+Alchamy API which gives us the analysis based on the word.
+
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/mashup2.png)
+
+Another example that displays negative sentiment 
 
 ![](https://github.com/nikky4222/ASE/blob/master/Lab3/Documentation/mashup3.png)
 
