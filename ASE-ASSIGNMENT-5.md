@@ -28,6 +28,8 @@ After the user gives the movie title as the input it will display the movie stor
 aslo the related movie and Google text to speech take the title as an input and voice out the title name.<br><br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab5/Documentation/home.png" width=550"/><br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab5/Documentation/home1.png" width=550"/><br>
+Also the user will be directed to Amazon if he wishes to buy the corresponding movie,also he can get the subtitles,watch the trailer and hear the sound tracks accordingly.<br><br>
+<img src="https://github.com/nikky4222/ASE/blob/master/Lab5/Documentation/homebuy.png" width=550"><br>
 ### Mobile Screenshot<br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab5/Documentation/homemob.png" width="250"/><br><br>
 As the speech cannot be displayed  please do execute the code .
