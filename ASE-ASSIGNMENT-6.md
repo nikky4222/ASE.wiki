@@ -1,4 +1,4 @@
-                                                   ASE LAB ASSIGNMENT 6
+                                                  ASE LAB ASSIGNMENT 6
 
 Name : Lakshmi Nikitha<br>
 Class id:22<br>
