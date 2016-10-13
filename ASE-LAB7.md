@@ -23,7 +23,7 @@ Then the user is redirected to the home page.where a movie details are displayed
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/home1.png"/>
 After clicking on one of the related searches an in app browser is opened to display the movie details<br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/inapp2.png" width="250"/>
-<img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/inapp1.png" />
+<img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/inapp4.png" />
 <br>
 After onclick of watch the trailer another ianpp browser is opened.<br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/inapp3.png" width="250"/><br>
@@ -32,7 +32,9 @@ using Geolocation cordova plugin<br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/geo.png" /><br>
 Next a map is loaded and displays the current location<br>
 <img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/maploa.png" width="250"/><br>
-<img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/map.png" width="250"hspace=10/><br>
+<img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/map.png" width="250" hspace=10/><br>
+A performance testing has been implemented using yslow<br>
+<img src="https://github.com/nikky4222/ASE/blob/master/Lab7/Documentation/yslow2.png" />
 
 
 
