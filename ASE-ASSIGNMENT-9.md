@@ -10,11 +10,11 @@ Class id :22<BR>
 4.	Application should have good UI/UX. 
 
 ##API'S Used<br>
-1.OMDB Api<br>
-2.Google related Search<br>
-3.Google Text to Voice<br>
-4
-OMDB Api provides the movie details,IMDB rationg,the cast and the crew.The movie name is given as an jason output to
+1.     OMDB Api<br>
+2.     Google related Search<br>
+3.     Web in app browser<br>
+
+OMDB Api provides the movie details,IMDB rating,the cast and the crew.The movie name is given as an jason output to
 Google related search and related movies for the given movie are displayed,also google text to voice is implemented.
 A private REST service is created by the mash up of the two apis.<br>
 A basic main page has been created where the user can login or register.<br><br>
@@ -28,6 +28,17 @@ Then we have login and registration page that does the basic validation based on
 <img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/regist.png" width="500"/><br>
 A home page is displayed which displays the movie details and related search details.<br>
 ###JSON<br>
-<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/jason1.png" width="500/><br>
+<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/jason1.png" width="500"/><br>
 ###HOME<br>
+<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/home.png" width="500"/><br>
+An in app browser is displayed if buy movie for the movie is clicked.<br>
+<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/homebuy.png" width="500"/><br>
+###JASON<br>
+<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/jason2.png" width="500/"><br>
+###HOME<br>
+<img src="https://github.com/nikky4222/ASE/blob/master/LAB9/documentation/home1.png" width="500"/><br>
+
+
+
+
 
